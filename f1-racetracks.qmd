@@ -23,10 +23,10 @@ library(leaflet)
 f1_tracks <- data.frame(
 
 # listed all of the racetracks 
-  Track = c("Albert Park Circuit", "Shanghai International Circuit", "Suzuka Circuit", "Miami International Autodrome", "Circuit Gilles Villeneuve", "Circuit de Monaco", "Circuit de Barcelona-Catalunya", "Red Bull Ring", "Silverstone Circuit", "Circuit de Spa-Francorchamps", "Hungaroring", "Circuit Zandvoort", "Monza Circuit", "Madring", "Baku City Circuit", "Marina Bay Street Circuit", "Circuit of the Americas", "Autodromo Hermanos Rodriguez", "Interlagos Circuit", "Las Vegas Strip Circuit", "Lusail International Circuit", "Yas Marina Circuit"),
+  Track = c("Albert Park Circuit", "Shanghai International Circuit", "Suzuka Circuit", "Miami International Autodrome", "Circuit Gilles Villeneuve", "Circuit de Monaco", "Circuit de Barcelona-Catalunya", "Red Bull Ring", "Silverstone Circuit", "Circuit de Spa-Francorchamps", "Hungaroring", "Circuit Zandvoort", "Monza Circuit", "Madring", "Baku City Circuit", "Sepang International Circuit", "Marina Bay Street Circuit", "Circuit of the Americas", "Autodromo Hermanos Rodriguez", "Interlagos Circuit", "Las Vegas Strip Circuit", "Lusail International Circuit", "Yas Marina Circuit"),
 
 # listed all of the host cities
-City = c("Melbourne, Australia", "Shanghai, China", "Suzuka, Japan", "Miami Gardens, U.S.", "Montreal, Canada", "Monte Carlo, Monaco", "Montmelo, Spain", "Spielberg, Austria", "Silverstone, U.K.", "Stavelot, Belgium", "Mogyorod, Hungary", "Zandvoort, Netherlands", "Monza, Italy", "Madrid, Spain", "Baku, Azerbaijan", "Singapore", "Austin, U.S.", "Mexico City, Mexico", "Sao Paulo, Brazil", "Paradise, U.S.", "Lusail, Qatar", "Abu Dhabu, UAE"),
+City = c("Melbourne, Australia", "Shanghai, China", "Suzuka, Japan", "Miami Gardens, U.S.", "Montreal, Canada", "Monte Carlo, Monaco", "Montmelo, Spain", "Spielberg, Austria", "Silverstone, U.K.", "Stavelot, Belgium", "Mogyorod, Hungary", "Zandvoort, Netherlands", "Monza, Italy", "Madrid, Spain", "Baku, Azerbaijan", "Sepang, Malaysia", "Singapore", "Austin, U.S.", "Mexico City, Mexico", "Sao Paulo, Brazil", "Paradise, U.S.", "Lusail, Qatar", "Abu Dhabu, UAE"),
 
 # listed all of the latitudes for each race
 Latitude = c(-37.849, 31.338, 34.843, 25.958, 45.5, 43.734, 41.57, 47.219, 52.078, 50.437, 47.582, 52.388, 45.615, 40.466, 40.372, 1.291, 30.132, 19.404, -23.703, 36.114, 25.490, 24.467), 
