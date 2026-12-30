@@ -29,10 +29,10 @@ f1_tracks <- data.frame(
 City = c("Melbourne, Australia", "Shanghai, China", "Suzuka, Japan", "Miami Gardens, U.S.", "Montreal, Canada", "Monte Carlo, Monaco", "Montmelo, Spain", "Spielberg, Austria", "Silverstone, U.K.", "Stavelot, Belgium", "Mogyorod, Hungary", "Zandvoort, Netherlands", "Monza, Italy", "Madrid, Spain", "Baku, Azerbaijan", "Sepang, Malaysia", "Singapore", "Austin, U.S.", "Mexico City, Mexico", "Sao Paulo, Brazil", "Paradise, U.S.", "Lusail, Qatar", "Abu Dhabu, UAE"),
 
 # listed all of the latitudes for each race
-Latitude = c(-37.849, 31.338, 34.843, 25.958, 45.5, 43.734, 41.57, 47.219, 52.078, 50.437, 47.582, 52.388, 45.615, 40.466, 40.372, 1.291, 30.132, 19.404, -23.703, 36.114, 25.490, 24.467), 
+Latitude = c(-37.849, 31.338, 34.843, 25.958, 45.5, 43.734, 41.57, 47.219, 52.078, 50.437, 47.582, 52.388, 45.615, 40.466, 40.372, 2.761, 1.291, 30.132, 19.404, -23.703, 36.114, 25.490, 24.467), 
 
 # listed all of the longitudes for each race
-Longitude = c(144.968, 121.221, 136.533, -80.238, -73.522, 7.42, 2.261, 14.764, -1.016, 5.971, 19.248, 4.544, 9.281, -3.616, 49.853, 103.864, -97.641, -99.09, -46.699, -115.172, 51.454, 54.603))
+Longitude = c(144.968, 121.221, 136.533, -80.238, -73.522, 7.42, 2.261, 14.764, -1.016, 5.971, 19.248, 4.544, 9.281, -3.616, 49.853, 101.738, 103.864, -97.641, -99.09, -46.699, -115.172, 51.454, 54.603))
 
 # customized pin icon and color
 pin <- awesomeIcons(icon = "flag-checkered", library = "fa",     markerColor = "red", iconColor = "#FFFFFF", extraClasses = "fa-inverse")
