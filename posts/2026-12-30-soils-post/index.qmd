@@ -1,0 +1,18 @@
+---
+title: "Agricultural Productivity in Washington State"
+description: "Analyzing differences in organic matter and bulk desntiy between Eastern and Western Washington"
+date: 11-29-2026
+categories: [Web Soil Survey, Soil Web, Data Visualization, Class Project]
+image: Eastern_Washington_map.svg.jpg
+draft: false
+---
+
+---
+
+This project was split into four separate assignments over the course of the quarter as we had to select our location(s), gather soil data online, receive feedback on our outline, and present our findings as a powerpoint video presentation.  I had lots of fun working on this project since the topic and motivating question was of our own choosing.  Therefore, I chose to focus my presentation on Washington state since I was very fond of the Pacific Northwest region.  
+
+------------------------------------------------------------------------
+
+![](soils_presentation.pdf){width="100%" height="1000px"}
+
+------------------------------------------------------------------------
